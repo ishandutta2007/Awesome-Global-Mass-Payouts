@@ -55,51 +55,51 @@ The global mass payouts and cross-border disbursement market is a multi-trillion
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
-- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   **Open-source payment orchestrator with payout routing**—Rust-based, supports smart routing, payouts, and multi-processor settlement. **Best for**: teams wanting open-source payout orchestration across multiple processors—accepting that payout coverage depends on connected PSPs.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   **Mission-critical, high-throughput distributed financial accounting database**—built for high-volume payment and payout clearing. **Best for**: teams building custom payout engines needing a fast, safe ledger—not a payout platform itself.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   **Open-source online accounting and vendor payment software**—manage bills, vendor payouts, multi-currency transactions, and financial reporting. **Best for**: SMBs and finance teams wanting self-hosted AP and vendor disbursement tracking.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Open-source HR and payroll management platform**—supports salary structures, bulk payroll runs, bank disbursement file exports, and multi-company workflows. **Best for**: organizations wanting self-hosted employee payroll and bulk salary disbursement preparation.
 
-- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   **Self-hosted Bitcoin and Lightning payment processor**—built-in batch payout pull-payments and automated disbursements. **Best for**: teams wanting self-sovereign crypto payouts without processor fees—accepting Bitcoin/Lightning rails only.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   **Open-source subscription billing and payment orchestration platform**—plugin architecture for batch settlements and payout connectors. **Best for**: teams already on Kill Bill wanting payout orchestration alongside subscription billing.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   **Open-source programmable financial ledger and money-movement orchestration**—designed for marketplaces and multi-party payouts. **Best for**: teams wanting a ledger foundation for custom payout workflows.
 
-- **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   **Production Go library and HTTP server for NACHA ACH batch payment files**—read, write, and validate NACHA files for automated US bank payouts and direct deposits. **Best for**: fintech engineering teams generating compliant ACH batch files directly—accepting that you still need a bank relationship for origination.
 
-- **[Rafiki (Interledger)](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+- **[Rafiki (Interledger)](https://github.com/interledger/rafiki)** [![GitHub_Stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
   **Open-source Interledger Protocol service**—enables instant cross-currency push payouts. **Best for**: teams exploring Interledger-based cross-border disbursements.
 
-- **[Moov PayGate](https://github.com/moov-io/paygate)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/paygate?style=social&color=white)](https://github.com/moov-io/paygate/stargazers)  
+- **[Moov PayGate](https://github.com/moov-io/paygate)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/paygate?style=social&color=white)](https://github.com/moov-io/paygate/stargazers)  
   **Open-source RESTful API for ACH origination**—supports micro-deposits and batch disbursement processing. **Best for**: teams wanting an HTTP API layer over ACH file generation.
 
-- **[PHP SEPA XML (`digitick/php-sepa-xml`)](https://github.com/digitick/php-sepa-xml)** [![GitHub stars](https://img.shields.io/github/stars/digitick/php-sepa-xml?style=social&color=white)](https://github.com/digitick/php-sepa-xml/stargazers)  
+- **[PHP SEPA XML (`digitick/php-sepa-xml`)](https://github.com/digitick/php-sepa-xml)** [![GitHub_Stars](https://img.shields.io/github/stars/digitick/php-sepa-xml?style=social&color=white)](https://github.com/digitick/php-sepa-xml/stargazers)  
   **Open-source PHP library for SEPA Credit Transfer (`pain.001`) XML files**—automated European batch payouts. **Best for**: PHP teams generating SEPA files for European disbursements.
 
-- **[Moov Wire](https://github.com/moov-io/wire)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/wire?style=social&color=white)](https://github.com/moov-io/wire/stargazers)  
+- **[Moov Wire](https://github.com/moov-io/wire)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/wire?style=social&color=white)](https://github.com/moov-io/wire/stargazers)  
   **Go library for building, parsing, and validating Fedwire Funds Service messages**—batch and wire transfer messages for US domestic high-value payouts. **Best for**: teams needing Fedwire file generation alongside ACH.
 
-- **[Moov ISO 20022](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+- **[Moov ISO 20022](https://github.com/moov-io/iso20022)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
   **Go library for generating and validating ISO 20022 financial messaging schemas**—`pain.001` credit transfers, `pacs.008` payments, `camt.053` statements. **Best for**: teams generating SEPA and international bank clearing files programmatically—accepting that you still need a bank or payment provider to submit them.
 
-- **[Stellar BatchPay](https://github.com/Batch-Pay/Stellar-Batch-Pay)** [![GitHub stars](https://img.shields.io/github/stars/Batch-Pay/Stellar-Batch-Pay?style=social&color=white)](https://github.com/Batch-Pay/Stellar-Batch-Pay/stargazers)  
+- **[Stellar BatchPay](https://github.com/Batch-Pay/Stellar-Batch-Pay)** [![GitHub_Stars](https://img.shields.io/github/stars/Batch-Pay/Stellar-Batch-Pay?style=social&color=white)](https://github.com/Batch-Pay/Stellar-Batch-Pay/stargazers)  
   **Toolkit for sending many transfers on Stellar**—immediate batch payouts for payroll, vendor settlements, rewards; CSV/JSON workflow; respects Stellar's 100-operations-per-transaction limit. **Best for**: teams wanting blockchain-native mass payouts with near-instant settlement—accepting crypto rails and Stellar wallet requirements.
 
-- **[PayD](https://github.com/Protocol-Guild/PayD)** [![GitHub stars](https://img.shields.io/github/stars/Protocol-Guild/PayD?style=social&color=white)](https://github.com/Protocol-Guild/PayD/stargazers)  
+- **[PayD](https://github.com/Protocol-Guild/PayD)** [![GitHub_Stars](https://img.shields.io/github/stars/Protocol-Guild/PayD?style=social&color=white)](https://github.com/Protocol-Guild/PayD/stargazers)  
   **Blockchain-based payroll system on Stellar**—pay employees and contractors in digital assets with near-instant settlement, employer dashboard, bulk CSV upload, and automated payment scheduling. **Best for**: organizations wanting to replace traditional banking rails with Stellar-based payouts—accepting crypto and anchor dependencies.
 
 **Frameworks for building custom systems**: For **generating compliant US ACH and international ISO 20022 bank files**, **Moov ACH** and **Moov ISO 20022** provide production-grade Go libraries—accepting that you still need a bank relationship for origination. For **payout routing across multiple processors**, **Hyperswitch** provides open-source orchestration—accepting that payout coverage depends on connected PSPs. For **blockchain-native mass payouts with near-instant settlement**, **Stellar BatchPay** and **PayD** offer CSV-driven batch disbursements. For **crypto payouts without processor fees**, **BTCPay Server** provides self-sovereign Bitcoin/Lightning disbursements. **No open-source project provides managed compliance, tax reporting, and global rail coverage**—Tipalti, Payoneer, and Wise handle W-8/W-9 collection, OFAC screening, and payouts to 190+ countries; open-source tools generate files or route crypto but leave regulatory obligations to you.
